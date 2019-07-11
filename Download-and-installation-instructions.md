@@ -9,7 +9,7 @@ As I mentioned on the [home page](https://github.com/simokron/lattice-cell-model
 
 ## Installation
 There isn't much of an 'installation' to be done, as it's all just source code, simply:
-* Open a terminal and navigate to a suitable folder (e.g. the home directory `~`);
+* Open a terminal and navigate to a suitable directory (e.g. home `~`);
 * Run `git clone https://github.com/simokron/lattice-cell-model.git`;
 * This will download all of the files and folders from the [master branch](https://github.com/simokron/lattice-cell-model/tree/master) of this repository.
 
